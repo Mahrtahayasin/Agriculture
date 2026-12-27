@@ -2,9 +2,6 @@
 
 An animated 3D district map of agriculture in Punjab, Pakistan. First version: Punjab only.
 
-## Run it
-`python3 -m http.server`, then open http://localhost:8000. An internet connection is needed for Three.js and fonts.
-
 ## Data
 Pakistan Bureau of Statistics (PBS), Agricultural Census 2024, Punjab tables 4.2 (irrigation), 6.5 (crop shares) and 7.1 (livestock): https://www.pbs.gov.pk/agriculture-census/
 
