@@ -1,3 +1,6 @@
+## Author
+**Taha Yasin**, BS Statistics and Data Analytical Sciences, Air University
+[Portfolio](https://mahrtahayasin.github.io/) · [LinkedIn](https://www.linkedin.com/in/taha-yasin-0127031ba/)
 # Pakistan Agricultural Intelligence
 
 An animated 3D district map of agriculture in Punjab, Pakistan. First version: Punjab only.
